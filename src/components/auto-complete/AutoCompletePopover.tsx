@@ -55,8 +55,8 @@ const AutoCompletePopover: React.FC<AutoCompletePopoverProps> = ({
             <FocusTrap {...focusTrapProps}>
               <Menu
                 style={{ maxHeight: 200, overflow: 'auto', width: menuWidth }}
-                onSelect={(event, itemId: number) => {
-                  const text = options[itemId];
+                onSelect={(event, itemId) => {
+                  const text = options[itemId as number];
                   if (text) {
                     insertAutoComplete(text);
                   }

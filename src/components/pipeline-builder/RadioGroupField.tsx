@@ -52,7 +52,7 @@ const RadioGroupField: React.FC<RadioGroupFieldProps> = ({
       fieldId={fieldId}
       isRequired={required}
       label={label}
-      labelIcon={labelIcon}
+      labelHelp={labelHelp}
       isInline={isInline}
     >
       {options.map((option) => {

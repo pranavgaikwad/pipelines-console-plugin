@@ -47,15 +47,15 @@ export const TektonTaskRunLog: React.FC<TektonTaskRunLogProps> = ({
     <>
       <div
         data-test-id="tr-logs-task-container"
-        className="odc-tekton-taskrun-log pf-v5-u-h-100 pf-v5-u-w-100"
+        className="odc-tekton-taskrun-log pf-v6-u-h-100 pf-v6-u-w-100"
       >
         <LogViewer
           useAnsiClasses={true}
           header={
-            <Banner className="pf-v5-l-flex pf-v5-l-gap-md">
+            <Banner className="pf-v6-l-flex pf-v6-l-gap-md">
               <span
                 data-test-id="logs-taskName"
-                className="pf-v5-u-font-size-md"
+                className="pf-v6-u-font-size-md"
               >
                 {taskName}
               </span>

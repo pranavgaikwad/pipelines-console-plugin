@@ -70,7 +70,7 @@ const NameSpaceDropdown: React.FC<NameSpaceDropdownProps> = ({
       <Dropdown
         isOpen={isOpen}
         onOpenChange={(isOpen: boolean) => setValue(isOpen)}
-        onSelect={setClosed}
+        onSelect={(_event, _value) => setClosed()}
         toggle={(toggleRef: React.Ref<MenuToggleElement>) => (
           <MenuToggle
             ref={toggleRef}

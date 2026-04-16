@@ -1,6 +1,7 @@
 import * as React from 'react';
 import {
   InputGroup,
+  InputGroupItem,
   InputGroupText,
   Spinner,
   TextInput,
@@ -43,7 +44,7 @@ const QuickSearchBar: React.FC<QuickSearchBarProps> = ({
       <InputGroupText className="ocs-quick-search-bar__icon ocs-quick-search-bar__border-none">
         {icon || <QuickSearchIcon />}
       </InputGroupText>
-      <div className="ocs-quick-search-bar__input-wrapper">
+      <InputGroupItem className="ocs-quick-search-bar__input-wrapper">
         {/* <span> is only used to calculate the width of input based on the text in search */}
         <span className="ocs-quick-search-bar__input-dummy" ref={spanRef}>
           {searchTerm?.length >= searchPlaceholder.length
@@ -74,7 +75,7 @@ const QuickSearchBar: React.FC<QuickSearchBarProps> = ({
             &mdash; {t('No results')}
           </InputGroupText>
         )}
-      </div>
+      </InputGroupItem>
       {!itemsLoaded && (
         <InputGroupText className="ocs-quick-search-bar__border-none ocs-quick-search-bar__spinner">
           <Spinner size="lg" />

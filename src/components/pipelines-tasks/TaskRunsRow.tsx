@@ -78,7 +78,10 @@ const TaskRunKebab: React.FC<TaskRunKebabProps> = ({ obj }) => {
     setIsOpen(!isOpen);
   };
 
-  const onSelect = () => {
+  const onSelect = (
+    _event?: React.MouseEvent<Element, MouseEvent>,
+    _value?: string,
+  ) => {
     setIsOpen(false);
   };
   const dropdownItems = [
@@ -252,7 +255,7 @@ const TaskRunsRow: React.FC<RowProps<TaskRunKind>> = ({
       <TableData
         activeColumnIDs={activeColumnIDs}
         id=""
-        className="dropdown-kebab-pf pf-v5-c-table__action"
+        className="dropdown-kebab-pf pf-v6-c-table__action"
       >
         <TaskRunKebab obj={obj} />
       </TableData>

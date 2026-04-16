@@ -48,10 +48,8 @@ const QuickSearchModal: React.FC<QuickSearchModalProps> = ({
       variant={ModalVariant.medium}
       aria-label={t('Quick search')}
       isOpen={isOpen}
-      showClose={false}
       position="top"
       positionOffset="15%"
-      hasNoBodyWrapper
       appendTo={viewContainer}
     >
       <QuickSearchModalBody
