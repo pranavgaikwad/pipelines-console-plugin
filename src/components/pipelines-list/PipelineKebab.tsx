@@ -75,7 +75,7 @@ const PipelineKebab: React.FC<PipelineKebabProps> = ({
     setIsOpen(!isOpen);
   };
 
-  const onSelect = () => {
+  const onSelect = (_event?: React.MouseEvent<Element, MouseEvent>) => {
     setIsOpen(false);
   };
 

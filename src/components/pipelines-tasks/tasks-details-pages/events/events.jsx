@@ -1,6 +1,6 @@
 import * as _ from 'lodash-es';
 import * as React from 'react';
-import { PageSection } from '@patternfly/react-core';
+import { Page, PageSection } from '@patternfly/react-core';
 import classNames from 'classnames';
 import * as PropTypes from 'prop-types';
 import { Link } from 'react-router-dom-v5-compat';
@@ -378,36 +378,38 @@ const EventStream = ({
       : t('Showing most recent {{count}} event', { count });
 
   return (
-    <PageSection isFilled variant="light">
-      <div className="co-sysevent-stream">
-        <div className="co-sysevent-stream__status">
-          <div className="co-sysevent-stream__timeline__btn-text">
-            {statusBtnTxt}
+    <Page>
+      <PageSection isFilled variant="secondary">
+        <div className="co-sysevent-stream">
+          <div className="co-sysevent-stream__status">
+            <div className="co-sysevent-stream__timeline__btn-text">
+              {statusBtnTxt}
+            </div>
+            <div
+              className="co-sysevent-stream__totals text-secondary"
+              data-test="event-totals"
+            >
+              {messageCount}
+            </div>
           </div>
-          <div
-            className="co-sysevent-stream__totals text-secondary"
-            data-test="event-totals"
-          >
-            {messageCount}
-          </div>
-        </div>
 
-        <div className={klass}>
-          <TogglePlay
-            active={active}
-            onClick={toggleStream}
-            className="co-sysevent-stream__timeline__btn"
-          />
-          <div className="co-sysevent-stream__timeline__end-message">
-            {t('Older events are not stored.')}
+          <div className={klass}>
+            <TogglePlay
+              active={active}
+              onClick={toggleStream}
+              className="co-sysevent-stream__timeline__btn"
+            />
+            <div className="co-sysevent-stream__timeline__end-message">
+              {t('Older events are not stored.')}
+            </div>
           </div>
+          {count > 0 && (
+            <EventStreamList events={filteredEvents} EventComponent={Inner} />
+          )}
+          {sysEventStatus}
         </div>
-        {count > 0 && (
-          <EventStreamList events={filteredEvents} EventComponent={Inner} />
-        )}
-        {sysEventStatus}
-      </div>
-    </PageSection>
+      </PageSection>
+    </Page>
   );
 };
 

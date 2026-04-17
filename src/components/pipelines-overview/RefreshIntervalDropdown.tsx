@@ -38,7 +38,7 @@ const IntervalDropdown: React.FC<Props> = ({ id, interval, setInterval }) => {
   return (
     <Dropdown
       isOpen={isOpen}
-      onSelect={setClosed}
+      onSelect={(_event, _value) => setClosed()}
       onOpenChange={(isOpen: boolean) => setValue(isOpen)}
       toggle={(toggleRef: React.Ref<MenuToggleElement>) => (
         <MenuToggle

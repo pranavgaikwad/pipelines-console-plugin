@@ -316,15 +316,15 @@ const PipelinesRunsStatusCard: React.FC<PipelinesRunsStatusCardProps> = ({
   }
 
   let xAxisStyle: ChartAxisProps['style'] = {
-    tickLabels: { fill: 'var(--pf-v5-global--Color--100)' },
+    tickLabels: { fill: 'var(--pf-t--global--text--color--regular)' },
   };
   const yAxisStyle: ChartAxisProps['style'] = {
-    tickLabels: { fill: 'var(--pf-v5-global--Color--100)' },
+    tickLabels: { fill: 'var(--pf-t--global--text--color--regular)' },
   };
   if (tickValues?.length > 7) {
     xAxisStyle = {
       tickLabels: {
-        fill: 'var(--pf-v5-global--Color--100)',
+        fill: 'var(--pf-v6-global--Color--100)',
         angle: 320,
         fontSize: 10,
         textAnchor: 'end',
@@ -421,7 +421,7 @@ const PipelinesRunsStatusCard: React.FC<PipelinesRunsStatusCardProps> = ({
               variant="danger"
               isInline
               title={t('Unable to load PipelineRun status')}
-              className="pf-v5-u-mb-md"
+              className="pf-v6-u-mb-md"
             />
           ) : (
             <Grid>
@@ -446,7 +446,7 @@ const PipelinesRunsStatusCard: React.FC<PipelinesRunsStatusCardProps> = ({
                           data={legendData}
                           style={{
                             labels: {
-                              fill: 'var(--pf-v5-global--Color--100)',
+                              fill: 'var(--pf-t--global--text--color--regular)',
                               fontSize: 14,
                             },
                           }}
@@ -456,7 +456,7 @@ const PipelinesRunsStatusCard: React.FC<PipelinesRunsStatusCardProps> = ({
                       subTitleComponent={
                         <ChartLabel
                           style={{
-                            fill: 'var(--pf-v5-global--Color--400)',
+                            fill: 'var(--pf-t--global--text--color--400)',
                             fontSize: 14,
                           }}
                         />
@@ -467,7 +467,7 @@ const PipelinesRunsStatusCard: React.FC<PipelinesRunsStatusCardProps> = ({
                       titleComponent={
                         <ChartLabel
                           style={{
-                            fill: 'var(--pf-v5-global--Color--100)',
+                            fill: 'var(--pf-t--global--text--color--regular)',
                             fontSize: 24,
                           }}
                         />

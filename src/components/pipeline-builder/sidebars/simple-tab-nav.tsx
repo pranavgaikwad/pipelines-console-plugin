@@ -30,9 +30,9 @@ export const SimpleTabNav: React.FC<SimpleTabNavProps> = ({
     selectedTab || tabs[0]?.name,
   );
 
-  const handleTabClick = (_e, tabIndex: string) => {
-    setActiveKey(tabIndex);
-    onClickTab && onClickTab(tabIndex);
+  const handleTabClick = (_e, tabIndex: string | number) => {
+    setActiveKey(String(tabIndex));
+    onClickTab && onClickTab(String(tabIndex));
   };
 
   return (

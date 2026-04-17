@@ -2,16 +2,16 @@
   &__signed-indicator {
     display: inline-block;
     --pf-c-table--cell--Color: var(
-      --pf-v5-global--BackgroundColor--dark-transparent-100
+      --pf-t--global--background--color--backdrop--default
     );
-    margin-left: var(--pf-v5-global--spacer--xs);
+    margin-left: var(--pf-t--global--spacer--100);
     vertical-align: middle;
   }
   &__results-indicator {
     display: inline-block;
-    margin-left: var(--pf-v5-global--spacer--xs);
+    margin-left: var(--pf-t--global--spacer--100);
     > svg {
-      color: var(--pf-v5-global--Color--400);
+      color: var(--pf-t--global--text--color--400);
     }
   }
 }

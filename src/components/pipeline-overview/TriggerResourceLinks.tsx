@@ -2,6 +2,7 @@ import * as React from 'react';
 import {
   DescriptionList,
   DescriptionListDescription,
+  DescriptionListGroup,
 } from '@patternfly/react-core';
 import {
   getGroupVersionKindForModel,
@@ -29,24 +30,26 @@ const TriggerResourceLinks: React.FC<TriggerResourceLinksProps> = ({
     <DescriptionList>
       {links.map(({ routeURL, triggerTemplateName }) => {
         return (
-          <DescriptionListDescription key={triggerTemplateName}>
-            <ResourceLink
-              groupVersionKind={getGroupVersionKindForModel(model)}
-              name={triggerTemplateName}
-              namespace={namespace}
-              title={triggerTemplateName}
-              inline
-            />
-            {routeURL && (
-              <div className="opp-trigger-template-link">
-                <ExternalLinkWithCopy
-                  key={routeURL}
-                  link={routeURL}
-                  text={routeURL}
-                />
-              </div>
-            )}
-          </DescriptionListDescription>
+          <DescriptionListGroup key={triggerTemplateName}>
+            <DescriptionListDescription>
+              <ResourceLink
+                groupVersionKind={getGroupVersionKindForModel(model)}
+                name={triggerTemplateName}
+                namespace={namespace}
+                title={triggerTemplateName}
+                inline
+              />
+              {routeURL && (
+                <div className="opp-trigger-template-link">
+                  <ExternalLinkWithCopy
+                    key={routeURL}
+                    link={routeURL}
+                    text={routeURL}
+                  />
+                </div>
+              )}
+            </DescriptionListDescription>
+          </DescriptionListGroup>
         );
       })}
     </DescriptionList>

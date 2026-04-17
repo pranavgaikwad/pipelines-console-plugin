@@ -189,14 +189,14 @@ const PipelineRunLogsComponent: React.FC<PipelineRunLogsProps> = ({
   )}/logs`;
 
   return (
-    <div className="odc-pipeline-run-logs-main-div pf-v5-u-h-100">
-      <div className="odc-pipeline-run-logs pf-v5-u-h-100 pf-v5-u-py-xl">
+    <div className="odc-pipeline-run-logs-main-div pf-v6-u-h-100">
+      <div className="odc-pipeline-run-logs pf-v6-u-h-100 pf-v6-u-py-xl">
         <div
           className="odc-pipeline-run-logs__tasklist"
           data-test-id="logs-tasklist"
         >
           {taskCount > 0 ? (
-            <Nav onSelect={onNavSelect} theme="light">
+            <Nav onSelect={onNavSelect}>
               <NavList className="odc-pipeline-run-logs__nav">
                 {taskRunNames.map((taskRunName) => {
                   const taskRun = tRuns.find(
@@ -236,7 +236,7 @@ const PipelineRunLogsComponent: React.FC<PipelineRunLogsProps> = ({
               </NavList>
             </Nav>
           ) : (
-            <div className="odc-pipeline-run-logs__nav pf-v5-u-text-align-center">
+            <div className="odc-pipeline-run-logs__nav pf-v6-u-text-align-center">
               {t('No task runs found')}
             </div>
           )}
@@ -255,12 +255,12 @@ const PipelineRunLogsComponent: React.FC<PipelineRunLogsProps> = ({
           />
         ) : (
           <div
-            className="pf-v5-u-w-100 pf-v5-u-pr-xl"
+            className="pf-v6-u-w-100 pf-v6-u-pr-xl"
             data-test-id="task-logs-error"
           >
             <LogViewer
               header={
-                <Banner className="pf-v5-u-font-size-md">{taskName}</Banner>
+                <Banner className="pf-v6-u-font-size-md">{taskName}</Banner>
               }
               hasLineNumbers={false}
               isTextWrapped={false}

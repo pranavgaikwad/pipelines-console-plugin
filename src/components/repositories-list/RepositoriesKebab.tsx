@@ -22,7 +22,10 @@ const RepositoriesKebab: React.FC<RepositoriesKebabProps> = ({ obj }) => {
     setIsOpen(!isOpen);
   };
 
-  const onSelect = () => {
+  const onSelect = (
+    _event?: React.MouseEvent<Element, MouseEvent>,
+    _value?: string | number,
+  ) => {
     setIsOpen(false);
   };
 

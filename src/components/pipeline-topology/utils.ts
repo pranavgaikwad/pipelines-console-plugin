@@ -719,9 +719,9 @@ export const getWhenExpressionDiamondState = (
       diamondColor = getRunStatusColor(status, t).pftoken.value;
     }
   } else if (!isFinallyTask) {
-    diamondColor = 'var(--pf-v5-global--BackgroundColor--200)';
+    diamondColor = 'var(--pf-v6-global--BackgroundColor--200)';
   } else {
-    diamondColor = 'var(--pf-v5-global--BackgroundColor--light-100)';
+    diamondColor = 'var(--pf-v6-global--BackgroundColor--light-100)';
   }
 
   let tooltipContent: string;
