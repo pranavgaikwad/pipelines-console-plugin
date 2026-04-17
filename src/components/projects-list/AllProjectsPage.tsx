@@ -1,8 +1,8 @@
 import { ListPageHeader } from '@openshift-console/dynamic-plugin-sdk';
 import {
   Divider,
-  Content,
-  ContentVariants,
+  Text,
+  TextVariants,
 } from '@patternfly/react-core';
 import * as React from 'react';
 import { useTranslation } from 'react-i18next';
@@ -18,9 +18,9 @@ const AllProjectsPage: React.FC<AllProjectsPageProps> = ({ pageTitle }) => {
   return (
     <>
       <ListPageHeader title={pageTitle || t('Pipelines')} />
-      <Content className="cp-all-projects-page-description" component={ContentVariants.p}>
+      <Text className="cp-all-projects-page-description" component={TextVariants.p}>
         {t('Select a Project to view its details')}
-      </Content>
+      </Text>
       <Divider className="co-divider" />
       <ProjectsList />
     </>

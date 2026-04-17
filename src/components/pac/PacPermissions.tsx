@@ -4,8 +4,8 @@ import {
   ExpandableSection,
   Grid,
   GridItem,
-  Content,
-  ContentVariants,
+  Text,
+  TextVariants,
 } from '@patternfly/react-core';
 import { useTranslation } from 'react-i18next';
 
@@ -24,7 +24,7 @@ const PacPermissions: React.FC = () => {
             label={t('Repository Permissions:')}
             fieldId="repo-permissions"
           >
-            <Content component={ContentVariants.small}>
+            <Text component={TextVariants.small}>
               {t('Checks: Read & Write')}
               <br />
               {t('Contents: Read & Write')}
@@ -38,7 +38,7 @@ const PacPermissions: React.FC = () => {
               {t('Organization plan: Readonly')}
               <br />
               {t('Pull requests: Read & Write')}
-            </Content>
+            </Text>
           </FormGroup>
         </GridItem>
         <GridItem>
@@ -46,11 +46,11 @@ const PacPermissions: React.FC = () => {
             label={t('Organization permissions:')}
             fieldId="org-permissions"
           >
-            <Content component={ContentVariants.small}>
+            <Text component={TextVariants.small}>
               {t('Members: Readonly')}
               <br />
               {t('Plan: Readonly')}
-            </Content>
+            </Text>
           </FormGroup>
         </GridItem>
         <GridItem>
@@ -58,7 +58,7 @@ const PacPermissions: React.FC = () => {
             label={t('Subscribe to events:')}
             fieldId="event-subscriptions"
           >
-            <Content component={ContentVariants.small}>
+            <Text component={TextVariants.small}>
               {t('Commit comment')}
               <br />
               {t('Issue comment')}
@@ -70,7 +70,7 @@ const PacPermissions: React.FC = () => {
               {t('Pull request review comment')}
               <br />
               {t('Push')}
-            </Content>
+            </Text>
           </FormGroup>
         </GridItem>
       </Grid>

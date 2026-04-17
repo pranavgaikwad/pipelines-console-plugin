@@ -10,8 +10,8 @@ import { LoadingBox } from '../status/status-box';
 import DetailsPage from '../details-page/DetailsPage';
 import {
   BreadcrumbItem,
-  Content,
-  ContentVariants,
+  Text,
+  TextVariants,
   Tooltip,
 } from '@patternfly/react-core';
 import { Link } from 'react-router-dom-v5-compat';
@@ -198,7 +198,7 @@ const PipelineRunDetailsPage: React.FC<PipelineRunDetailsPageProps> = ({
     <DetailsPage
       obj={pipelineRun}
       headTitle={name}
-      title={<Content component={ContentVariants.h1}>{resourceTitleFunc}</Content>}
+      title={<Text component={TextVariants.h1}>{resourceTitleFunc}</Text>}
       model={PipelineRunModel}
       breadcrumbs={[
         <BreadcrumbItem key="app-link" component="div">

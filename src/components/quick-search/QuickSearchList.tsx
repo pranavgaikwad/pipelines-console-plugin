@@ -7,8 +7,8 @@ import {
   Split,
   SplitItem,
   Label,
-  Content,
-  ContentVariants,
+  Text,
+  TextVariants,
 } from '@patternfly/react-core';
 import cx from 'classnames';
 import { useTranslation } from 'react-i18next';
@@ -150,12 +150,12 @@ const QuickSearchList: React.FC<QuickSearchListProps> = ({
                           </Split>
                         </SplitItem>
                         <SplitItem>
-                          <Content
-                            component={ContentVariants.small}
+                          <Text
+                            component={TextVariants.small}
                             data-test={`item-name-${item.name}-${item.provider}-secondary-label`}
                           >
                               {item.provider}
-                          </Content>
+                          </Text>
                         </SplitItem>
                       </Split>
                     </DataListCell>

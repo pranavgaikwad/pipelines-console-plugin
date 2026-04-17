@@ -11,7 +11,7 @@ const PipelineBuilderHeader: React.FC = () => {
     <div className="odc-pipeline-builder-header">
       <Flex className="odc-pipeline-builder-header__content">
         <FlexItem grow={{ default: 'grow' }}>
-          <PageSection variant="secondary" isFilled className="pf-v6-u-pb-0">
+          <PageSection variant="light" isFilled className="pf-v6-u-pb-0">
             <Title headingLevel="h2">{t('Pipeline builder')}</Title>
           </PageSection>
         </FlexItem>

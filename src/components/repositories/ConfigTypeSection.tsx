@@ -3,7 +3,7 @@ import {
   FormGroup,
   Flex,
   FlexItem,
-  Content,
+  TextContent,
   FormSection,
   Tile,
 } from '@patternfly/react-core';
@@ -37,11 +37,11 @@ const ConfigTypeSection: React.FC<ConfigTypeSectionProps> = ({
 
   return (
     <>
-      <Content>
+      <TextContent>
         {t(
           'A GitHub App is already set up for this cluster. To use it, install the GitHub app on your personal account or GitHub organization.',
         )}
-      </Content>
+      </TextContent>
       <FormSection className="pf-v6-u-mt-0">
         <FormGroup fieldId="method">
           <Flex>

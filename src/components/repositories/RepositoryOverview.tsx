@@ -1,7 +1,7 @@
 import {
   Alert,
   AlertVariant,
-  Content,
+  TextContent,
   Title,
   TitleSizes,
   FormGroup,
@@ -54,7 +54,7 @@ const RepositoryOverview = () => {
         </Title>
       </FormGroup>
       <FormGroup fieldId="instructions">
-        <Content>
+        <TextContent>
           <Trans t={t} ns="plugin__pipelines-console-plugin">
             Copy this code to <code className="co-code">.tekton</code> directory
             in your <a href={values.gitUrl}>Git repository</a>.{' '}
@@ -63,26 +63,26 @@ const RepositoryOverview = () => {
               href="https://pipelinesascode.com/docs/guide/authoringprs/"
             />
           </Trans>
-        </Content>
-        <Content>
+        </TextContent>
+        <TextContent>
           <Trans t={t} ns="plugin__pipelines-console-plugin">
             You can now add PipelineRuns to the{' '}
             <code className="co-code">.tekton</code> directory in your{' '}
             <a href={values.gitUrl}>Git repository</a> and execute them on Git
             events.
           </Trans>
-        </Content>
+        </TextContent>
       </FormGroup>
       <FormGroup fieldId="step-1">
         <Title headingLevel="h4" size={TitleSizes.md}>
           {t('Step 1')}
         </Title>
         <Trans t={t} ns="plugin__pipelines-console-plugin">
-          <Content>
+          <TextContent>
             In your repository, create the{' '}
             <code className="co-code">.tekton</code> directory to store you
             pipeline.
-          </Content>
+          </TextContent>
         </Trans>
       </FormGroup>
       <FormGroup fieldId="step-2">
@@ -90,12 +90,12 @@ const RepositoryOverview = () => {
           {t('Step 2')}
         </Title>
         <Trans t={t} ns="plugin__pipelines-console-plugin">
-          <Content>
+          <TextContent>
             In the <code className="co-code">.tekton</code> directory, create a
             new file called
             <code className="co-code">push.yaml</code> and add the following
             code:
-          </Content>
+          </TextContent>
         </Trans>
         <ClipboardCopy
           isCode
@@ -111,9 +111,9 @@ const RepositoryOverview = () => {
         <Title headingLevel="h4" size={TitleSizes.md}>
           {t('Step 3')}
         </Title>
-        <Content>
+        <TextContent>
           {t('Commit these changes and push them to your Git repository.')}
-        </Content>
+        </TextContent>
       </FormGroup>
       {!(
         values.gitProvider === GitProvider.GITHUB &&
@@ -126,12 +126,12 @@ const RepositoryOverview = () => {
             <Title headingLevel="h4" size={TitleSizes.md}>
               {t('Step 4')}
             </Title>
-            <Content>
+            <TextContent>
               <Trans t={t} ns="plugin__pipelines-console-plugin">
                 Webhook URL to configure the webhook in your Git repository:
               </Trans>
-            </Content>
-            <Content>
+            </TextContent>
+            <TextContent>
               <ClipboardCopy
                 isReadOnly
                 hoverTip={t('Copy to clipboard')}
@@ -140,11 +140,11 @@ const RepositoryOverview = () => {
               >
                 {values.webhook.url}
               </ClipboardCopy>
-            </Content>
+            </TextContent>
           </FormGroup>
         )}
       <FormGroup fieldId="step-5">
-        <Content>
+        <TextContent>
           <Trans t={t} ns="plugin__pipelines-console-plugin">
             You can install Tekton CLI from{' '}
             <ExternalLink
@@ -154,7 +154,7 @@ const RepositoryOverview = () => {
             page and generate example pipelineruns using the{' '}
             <code className="co-code">tkn pac generate</code>
           </Trans>
-        </Content>
+        </TextContent>
         <br />
         <Trans t={t} ns="plugin__pipelines-console-plugin">
           Your Git repository is now configured to run{' '}

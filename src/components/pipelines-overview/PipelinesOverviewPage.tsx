@@ -54,7 +54,7 @@ const PipelinesOverviewPage: React.FC = () => {
 
   return (
     <>
-      <PageSection variant="secondary" className="pf-v6-u-pl-md">
+      <PageSection variant="light" className="pf-v6-u-pl-md">
         <Title headingLevel="h2">{t('Overview')}</Title>
       </PageSection>
       <Flex className="project-dropdown-label__flex pf-v6-u-mt-md">

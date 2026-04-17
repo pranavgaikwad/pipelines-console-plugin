@@ -6,8 +6,8 @@ import {
   Hint,
   HintBody,
   PageSection,
-  Content,
-  ContentVariants,
+  Text,
+  TextVariants,
 } from '@patternfly/react-core';
 import { Trans, useTranslation } from 'react-i18next';
 import { PageBody } from '../pipeline-builder/form-utils';
@@ -143,9 +143,9 @@ const PacOverview: React.FC<PacOverviewProps> = ({
           <FormGroup fieldId="app-overview">
             {annotations?.appName && (
               <FormGroup label={t('App Name')} fieldId="app-name">
-                <Content component={ContentVariants.small}>
+                <Text component={TextVariants.small}>
                   {annotations.appName}
-                </Content>
+                </Text>
               </FormGroup>
             )}
             <br />

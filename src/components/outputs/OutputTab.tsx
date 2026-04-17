@@ -17,7 +17,7 @@ const OutputTab: React.FC<{ obj: PipelineRunKind }> = ({
   const { t } = useTranslation('plugin__pipelines-console-plugin');
 
   return pipelineRun.status?.pipelineResults || pipelineRun.status?.results ? (
-    <PageSection variant="secondary" isFilled>
+    <PageSection variant="light" isFilled>
       <ResultsList
         results={
           pipelineRun.status?.pipelineResults || pipelineRun.status?.results

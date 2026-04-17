@@ -7,7 +7,7 @@ import {
   EmptyState,
   EmptyStateBody,
   EmptyStateVariant,
-  Content,
+  TextContent,
 } from '@patternfly/react-core';
 import { useTranslation } from 'react-i18next';
 import { CamelCaseWrap, K8sKind } from '@openshift-console/dynamic-plugin-sdk';
@@ -156,7 +156,7 @@ export const ExploreType: React.FC<ExploreTypeProps> = (props) => {
           })}
         </Breadcrumb>
       )}
-      <Content>
+      <TextContent>
         {description && (
           <p className="co-break-word co-pre-wrap">
             <LinkifyExternal>{description}</LinkifyExternal>
@@ -215,7 +215,7 @@ export const ExploreType: React.FC<ExploreTypeProps> = (props) => {
             )}
           </ul>
         )}
-      </Content>
+      </TextContent>
     </>
   );
 };

@@ -1,4 +1,4 @@
-import { BreadcrumbItem, Content, ContentVariants } from '@patternfly/react-core';
+import { BreadcrumbItem, Text, TextVariants } from '@patternfly/react-core';
 import * as React from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom-v5-compat';
 import { useTranslation } from 'react-i18next';
@@ -137,7 +137,7 @@ const PipelineDetailsPage = () => {
     <DetailsPage
       obj={pipeline}
       headTitle={name}
-      title={<Content component={ContentVariants.h1}>{resourceTitleFunc}</Content>}
+      title={<Text component={TextVariants.h1}>{resourceTitleFunc}</Text>}
       model={PipelineModel}
       breadcrumbs={[
         <BreadcrumbItem key="app-link" component="div">

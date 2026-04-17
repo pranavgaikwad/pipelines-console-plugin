@@ -5,9 +5,10 @@ import { useTranslation } from 'react-i18next';
 import {
   ActionGroup,
   Button,
-  Content,
+  Text,
+  TextContent,
   Modal,
-  ContentVariants,
+  TextVariants,
 } from '@patternfly/react-core';
 import { ButtonBar } from '../common/button-bar';
 import CloseButton from './CloseButton';
@@ -18,8 +19,8 @@ export const ModalTitle: React.FC<ModalTitleProps> = ({
   close,
 }) => (
   <div className={className}>
-    <Content>
-      <Content component={ContentVariants.h1} data-test-id="modal-title">
+    <TextContent>
+      <Text component={TextVariants.h1} data-test-id="modal-title">
         {children}
         {close && (
           <CloseButton
@@ -30,8 +31,8 @@ export const ModalTitle: React.FC<ModalTitleProps> = ({
             additionalClassName="co-close-button--float-right"
           />
         )}
-      </Content>
-    </Content>
+      </Text>
+    </TextContent>
   </div>
 );
 

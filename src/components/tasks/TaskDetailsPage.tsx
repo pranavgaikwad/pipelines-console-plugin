@@ -1,6 +1,6 @@
 import * as React from 'react';
 import { useTranslation } from 'react-i18next';
-import { BreadcrumbItem, Content, ContentVariants } from '@patternfly/react-core';
+import { BreadcrumbItem, Text, TextVariants } from '@patternfly/react-core';
 import { Link, useNavigate, useParams } from 'react-router-dom-v5-compat';
 import {
   getGroupVersionKindForModel,
@@ -70,7 +70,7 @@ const TaskDetailsPage: React.FC<TaskDetailsPageProps> = () => {
     <DetailsPage
       obj={task}
       model={TaskModel}
-      title={<Content component={ContentVariants.h1}>{resourceTitleFunc}</Content>}
+      title={<Text component={TextVariants.h1}>{resourceTitleFunc}</Text>}
       actions={[
         {
           key: 'edit-labels',

@@ -22,7 +22,7 @@ const PipelineRunParametersForm: React.FC<PipelineRunParametersFormProps> = ({
       <Formik initialValues={initialValues} onSubmit={null}>
         {() => (
           <PageSection
-            variant="secondary"
+            variant="light"
             isFilled
             className="pipelines-console-plugin__page-section-width pf-v6-u-p-0 pipelines-console-plugin__background-transparent"
           >

@@ -12,7 +12,8 @@ import {
   PageGroup,
   PageSection,
   PageSectionVariants,
-  Content,
+  Text,
+  TextContent,
 } from '@patternfly/react-core';
 import {
   HorizontalNav,
@@ -120,10 +121,10 @@ const DetailsPage: React.FC<React.PropsWithChildren<DetailsPageProps>> = ({
         )}
         <Flex style={{ paddingTop: 'var(--pf-t--global--spacer--300)' }}>
           <FlexItem>
-            <Content>
+            <TextContent>
               {renderTitle()}
-              {description && <Content component="p">{description}</Content>}
-            </Content>
+              {description && <Text component="p">{description}</Text>}
+            </TextContent>
           </FlexItem>
           {actions?.length ? (
             <FlexItem align={{ default: 'alignRight' }}>
