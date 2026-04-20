@@ -31,8 +31,8 @@ export const SimpleTabNav: React.FC<SimpleTabNavProps> = ({
   );
 
   const handleTabClick = (_e, tabIndex: TabProps['eventKey']) => {
-    setActiveKey(tabIndex);
-    onClickTab && onClickTab(tabIndex);
+    setActiveKey(String(tabIndex));
+    onClickTab && onClickTab(String(tabIndex));
   };
 
   return (
@@ -41,7 +41,7 @@ export const SimpleTabNav: React.FC<SimpleTabNavProps> = ({
         activeKey={activeKey}
         onSelect={handleTabClick}
         className={classNames(
-          { 'pf-u-mb-md': withinSidebar },
+          { 'pf-v6-u-mb-md': withinSidebar },
           additionalClassNames,
         )}
         unmountOnExit

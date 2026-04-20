@@ -19,7 +19,7 @@ export const EditorToggle: React.FC<EditorToggleProps> = ({
   return (
     <div className="co-synced-editor__editor-toggle">
       <Flex
-        spaceItems={{ default: 'spaceItemsMd' }}
+        gap={{ default: 'gapMd' }}
         alignItems={{ default: 'alignItemsCenter' }}
         role="radiogroup"
         aria-labelledby="radio-group-title-editor-toggle"

@@ -142,7 +142,7 @@ const LogsWrapperComponent: React.FC<
     >
       <div
         className={`pf-v6-l-flex pf-m-gap-md pf-m-align-items-center pf-m-justify-content-flex-end ${
-          isFullscreen ? 'pf-v5-u-background-color-100 pf-v5-u-p-sm' : ''
+          isFullscreen ? 'pf-v6-u-background-color-100 pf-v6-u-p-sm' : ''
         }`}
       >
         <Button variant="link" onClick={downloadLogs} isInline>

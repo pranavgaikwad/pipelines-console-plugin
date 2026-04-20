@@ -130,11 +130,8 @@ describe('pipelineQuickSearchDetails', () => {
         />,
       );
       await waitFor(() => {
-        expect(
-          getByRole('button', { name: 'Install and add' }).getAttribute(
-            'aria-disabled',
-          ),
-        ).toBe('true');
+        const button = getByRole('button', { name: 'Install and add' }) as HTMLButtonElement;
+        expect(button.disabled).toBe(true);
       });
     });
 
@@ -144,9 +141,8 @@ describe('pipelineQuickSearchDetails', () => {
         <PipelineQuickSearchDetails {...taskProps} selectedItem={customTask} />,
       );
       await waitFor(() => {
-        expect(
-          getByRole('button', { name: 'Add' }).getAttribute('aria-disabled'),
-        ).toBe('false');
+        const button = getByRole('button', { name: 'Add' }) as HTMLButtonElement;
+        expect(button.disabled).toBe(false);
       });
     });
 
@@ -155,9 +151,8 @@ describe('pipelineQuickSearchDetails', () => {
         <PipelineQuickSearchDetails {...taskProps} />,
       );
       await waitFor(() => {
-        expect(
-          getByRole('button', { name: 'Add' }).getAttribute('aria-disabled'),
-        ).toBe('false');
+        const button = getByRole('button', { name: 'Add' }) as HTMLButtonElement;
+        expect(button.disabled).toBe(false);
       });
     });
 

@@ -11,6 +11,7 @@ import {
   getEdgesFromNodes,
   getSpacerNodes,
 } from '@patternfly/react-topology';
+import * as dagre from 'dagre';
 import * as _ from 'lodash';
 import {
   PipelineKind,
