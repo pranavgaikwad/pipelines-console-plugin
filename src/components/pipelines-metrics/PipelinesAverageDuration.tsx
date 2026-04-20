@@ -11,7 +11,7 @@ import {
   ChartGroup,
   ChartThemeColor,
   ChartVoronoiContainer,
-} from '@patternfly/react-charts';
+} from '@patternfly/react-charts/victory';
 import { Alert, Card, CardBody, CardTitle } from '@patternfly/react-core';
 import { useFlag } from '@openshift-console/dynamic-plugin-sdk';
 import { LoadingInline } from '../Loading';
@@ -210,15 +210,15 @@ const PipelinesAverageDuration: React.FC<PipelinesAverageDurationProps> = ({
   }
 
   let xAxisStyle: ChartAxisProps['style'] = {
-    tickLabels: { fill: 'var(--pf-v5-global--Color--100)', fontSize: 12 },
+    tickLabels: { fill: 'var(--pf-t--global--text--color--regular)', fontSize: 12 },
   };
   const yAxisStyle: ChartAxisProps['style'] = {
-    tickLabels: { fill: 'var(--pf-v5-global--Color--100)', fontSize: 12 },
+    tickLabels: { fill: 'var(--pf-t--global--text--color--regular)', fontSize: 12 },
   };
   if (tickValues.length > 7) {
     xAxisStyle = {
       tickLabels: {
-        fill: 'var(--pf-v5-global--Color--100)',
+        fill: 'var(--pf-t--global--text--color--regular)',
         angle: 320,
         fontSize: 10,
         textAnchor: 'end',
@@ -243,7 +243,7 @@ const PipelinesAverageDuration: React.FC<PipelinesAverageDurationProps> = ({
               variant="danger"
               isInline
               title={t('Unable to load average duration')}
-              className="pf-v5-u-my-lg pf-v5-u-ml-lg"
+              className="pf-v6-u-my-lg pf-v6-u-ml-lg"
             />
           ) : (
             <div className="pipeline-overview__number-of-plr-card__bar-chart-div">
@@ -283,7 +283,7 @@ const PipelinesAverageDuration: React.FC<PipelinesAverageDurationProps> = ({
                   </ChartGroup>
                 </Chart>
               ) : (
-                <div className="pipeline-overview__number-of-plr-card__loading pf-v5-u-h-100">
+                <div className="pipeline-overview__number-of-plr-card__loading pf-v6-u-h-100">
                   <LoadingInline />
                 </div>
               )}

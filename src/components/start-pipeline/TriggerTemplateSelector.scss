@@ -1,9 +1,9 @@
 .odc-trigger-template-selector {
   &__confirmationMessage {
-    padding: var(--pf-v5-global--spacer--md) 0;
+    padding: var(--pf-t--global--spacer--300) 0;
   }
 
   &__pfModalHack {
-    padding: var(--pf-v5-global--spacer--md);
+    padding: var(--pf-t--global--spacer--300);
   }
 }

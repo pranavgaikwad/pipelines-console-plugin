@@ -10,10 +10,8 @@ import {
   MenuToggle,
   MenuToggleElement,
   PageGroup,
+  Content,
   PageSection,
-  PageSectionVariants,
-  Text,
-  TextContent,
 } from '@patternfly/react-core';
 import {
   HorizontalNav,
@@ -119,12 +117,12 @@ const DetailsPage: React.FC<React.PropsWithChildren<DetailsPageProps>> = ({
             breadcrumbs={breadcrumbs}
           />
         )}
-        <Flex style={{ paddingTop: 'var(--pf-v5-global--spacer--md)' }}>
+        <Flex style={{ paddingTop: 'var(--pf-t--global--spacer--300)' }}>
           <FlexItem>
-            <TextContent>
+            <Content>
               {renderTitle()}
-              {description && <Text component="p">{description}</Text>}
-            </TextContent>
+              {description && <Content component="p">{description}</Content>}
+            </Content>
           </FlexItem>
           {actions?.length ? (
             <FlexItem align={{ default: 'alignRight' }}>
@@ -154,7 +152,7 @@ const DetailsPage: React.FC<React.PropsWithChildren<DetailsPageProps>> = ({
       {preComponent}
       <HorizontalNav pages={pages} resource={obj} />
       {footer && (
-        <PageSection variant={PageSectionVariants.light} isFilled={false}>
+        <PageSection variant="secondary" isFilled={false}>
           {footer}
         </PageSection>
       )}

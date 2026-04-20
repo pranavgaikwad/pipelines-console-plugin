@@ -1,8 +1,8 @@
-import { global_active_color_100 as almostApprovedColor } from '@patternfly/react-tokens/dist/js/global_active_color_100';
-import { global_active_color_400 as partiallyApprovedColor } from '@patternfly/react-tokens/dist/js/global_active_color_400';
-import { global_palette_black_500 as waitColor } from '@patternfly/react-tokens/dist/js/global_palette_black_500';
-import { global_palette_green_500 as approveColor } from '@patternfly/react-tokens/dist/js/global_palette_green_500';
-import { global_palette_red_100 as rejectColor } from '@patternfly/react-tokens/dist/js/global_palette_red_100';
+import { t_global_color_brand_default as almostApprovedColor } from '@patternfly/react-tokens/dist/js/t_global_color_brand_default';
+import { t_global_color_brand_100 as partiallyApprovedColor } from '@patternfly/react-tokens/dist/js/t_global_color_brand_100';
+import { t_color_gray_40 as waitColor } from '@patternfly/react-tokens/dist/js/t_color_gray_40';
+import { t_color_green_60 as approveColor } from '@patternfly/react-tokens/dist/js/t_color_green_60';
+import { t_color_red_orange_60 as rejectColor } from '@patternfly/react-tokens/dist/js/t_color_red_orange_60';
 import { ApprovalFields, ApprovalLabels } from '../../consts';
 import {
   ApprovalStatus,

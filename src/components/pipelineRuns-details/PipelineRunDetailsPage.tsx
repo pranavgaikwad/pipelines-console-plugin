@@ -10,8 +10,8 @@ import { LoadingBox } from '../status/status-box';
 import DetailsPage from '../details-page/DetailsPage';
 import {
   BreadcrumbItem,
-  Text,
-  TextVariants,
+  Content,
+  ContentVariants,
   Tooltip,
 } from '@patternfly/react-core';
 import { Link } from 'react-router-dom-v5-compat';
@@ -156,7 +156,7 @@ const PipelineRunDetailsPage: React.FC<PipelineRunDetailsPageProps> = ({
 
   const resourceTitleFunc = React.useMemo((): string | JSX.Element => {
     return (
-      <div className="pipelinerun-details-page pf-v5-l-flex pf-v5-l-gap-md pf-v5-u-align-items-center">
+      <div className="pipelinerun-details-page pf-v6-l-flex pf-v6-l-gap-md pf-v6-u-align-items-center">
         {pipelineRun?.metadata?.name}{' '}
         {pipelineRun?.metadata?.annotations?.[chainsSignedAnnotation] ===
           'true' && (
@@ -198,13 +198,13 @@ const PipelineRunDetailsPage: React.FC<PipelineRunDetailsPageProps> = ({
     <DetailsPage
       obj={pipelineRun}
       headTitle={name}
-      title={<Text component={TextVariants.h1}>{resourceTitleFunc}</Text>}
+      title={<Content component={ContentVariants.h1}>{resourceTitleFunc}</Content>}
       model={PipelineRunModel}
       breadcrumbs={[
         <BreadcrumbItem key="app-link" component="div">
           <Link
             data-test="breadcrumb-link"
-            className="pf-v5-c-breadcrumb__link"
+            className="pf-v6-c-breadcrumb__link"
             to={`/pipelines/ns/${namespace}/pipeline-runs`}
           >
             {t('PipelineRuns')}

@@ -33,8 +33,8 @@ const PipelineParametersForm: React.FC<PipelineParametersFormProps> = ({
     <Form onSubmit={handleSubmit}>
       <PageSection
         isFilled
-        variant="light"
-        className="pipelines-console-plugin__page-section-width pf-v5-u-p-0 pipelines-console-plugin__background-transparent"
+        variant="secondary"
+        className="pipelines-console-plugin__page-section-width pf-v6-u-p-0 pipelines-console-plugin__background-transparent"
       >
         <PipelineParameters
           fieldName="parameters"

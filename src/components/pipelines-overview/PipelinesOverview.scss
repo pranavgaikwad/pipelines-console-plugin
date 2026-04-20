@@ -1,11 +1,11 @@
 .card-border {
-  border: var(--pf-v5-global--BorderWidth--sm) solid
-    var(--pf-v5-global--Color--light-300);
+  border: var(--pf-t--global--border--width--regular) solid
+    var(--pf-t--global--text--color--300);
 }
 
 .pipelines-overview__cards {
-  margin-top: var(--pf-v5-global--gutter);
-  margin-bottom: var(--pf-v5-global--gutter);
+  margin-top: var(--pf-t--global--spacer--gutter--default);
+  margin-bottom: var(--pf-t--global--spacer--gutter--default);
 }
 
 .pipeline-overview__pipelinerun-status-card {
@@ -31,59 +31,59 @@
   display: block;
 
   &__flex {
-    margin-left: var(--pf-v5-global--spacer--md);
+    margin-left: var(--pf-t--global--spacer--300);
   }
 }
 
 .pipeline-overview__duration-card {
   &__grid {
-    margin-bottom: var(--pf-v5-global--spacer--sm);
+    margin-bottom: var(--pf-t--global--spacer--200);
   }
 
   &__icon {
-    margin-right: var(--pf-v5-global--spacer--sm);
+    margin-right: var(--pf-t--global--spacer--200);
   }
 
   &__info-icon {
-    margin-right: var(--pf-v5-global--spacer--sm);
-    color: var(--pf-v5-global--palette--blue-400);
+    margin-right: var(--pf-t--global--spacer--200);
+    color: var(--pf-t--color--blue--50);
   }
 
   &__value {
-    color: var(--pf-v5-global--palette--blue-400);
+    color: var(--pf-t--color--blue--50);
   }
 }
 
 .pipeline-overview__totals-card {
-  margin-left: var(--pf-v5-global--spacer--md);
-  margin-right: var(--pf-v5-global--spacer--md);
+  margin-left: var(--pf-t--global--spacer--300);
+  margin-right: var(--pf-t--global--spacer--300);
 
   &__grid {
-    margin-bottom: var(--pf-v5-global--spacer--sm);
+    margin-bottom: var(--pf-t--global--spacer--200);
   }
 
   &__label {
-    margin-right: var(--pf-v5-global--spacer--sm);
-    height: var(--pf-v5-global--spacer--md);
+    margin-right: var(--pf-t--global--spacer--200);
+    height: var(--pf-t--global--spacer--300);
   }
 
   &__repo-label {
-    margin-right: var(--pf-v5-global--spacer--md);
-    height: var(--pf-v5-global--spacer--md);
+    margin-right: var(--pf-t--global--spacer--300);
+    height: var(--pf-t--global--spacer--300);
   }
 
   &__icon {
-    margin-right: var(--pf-v5-global--spacer--md);
-    margin-left: var(--pf-v5-global--spacer--sm);
+    margin-right: var(--pf-t--global--spacer--300);
+    margin-left: var(--pf-t--global--spacer--200);
   }
 
   &__value {
-    color: var(--pf-v5-global--palette--blue-400);
+    color: var(--pf-t--color--blue--50);
   }
 }
 
 .pipeline-overview__number-of-plr-card {
-  .pf-v5-c-card__title {
+  .pf-v6-c-card__title {
     padding-bottom: 0;
   }
 
@@ -102,7 +102,7 @@
   }
 
   &__loading {
-    padding-left: var(--pf-v5-global--spacer--md);
+    padding-left: var(--pf-t--global--spacer--300);
   }
 }
 
@@ -112,7 +112,7 @@
   }
 
   &__grid {
-    margin-bottom: var(--pf-v5-global--spacer--md);
+    margin-bottom: var(--pf-t--global--spacer--300);
   }
 
   &__table {
@@ -132,20 +132,20 @@
 .pipeline-overview__search-input {
   height: fit-content;
   width: 220px;
-  margin-left: var(--pf-v5-global--spacer--sm);
+  margin-left: var(--pf-t--global--spacer--200);
 }
 
 .pipeline-overview__duration-total-plr-grid {
-  padding-left: var(--pf-v5-global--spacer--md);
-  padding-right: var(--pf-v5-global--spacer--md);
-  padding-top: var(--pf-v5-global--spacer--md);
-  padding-bottom: var(--pf-v5-global--spacer--md);
+  padding-left: var(--pf-t--global--spacer--300);
+  padding-right: var(--pf-t--global--spacer--300);
+  padding-top: var(--pf-t--global--spacer--300);
+  padding-bottom: var(--pf-t--global--spacer--300);
 }
 
 .pipelines-metrics__background {
-  background-color: var(--pf-v5-global--BackgroundColor--200);
-  padding-left: var(--pf-v5-global--spacer--md);
-  padding-right: var(--pf-v5-global--spacer--md);
-  padding-top: var(--pf-v5-global--spacer--md);
-  padding-bottom: var(--pf-v5-global--spacer--sm);
+  background-color: var(--pf-t--global--background--color--300);
+  padding-left: var(--pf-t--global--spacer--300);
+  padding-right: var(--pf-t--global--spacer--300);
+  padding-top: var(--pf-t--global--spacer--300);
+  padding-bottom: var(--pf-t--global--spacer--200);
 }

@@ -32,7 +32,10 @@ const TaskSidebarHeader: React.FC<TaskSidebarHeaderProps> = ({
     setIsOpen(!isOpen);
   };
 
-  const onSelect = () => {
+  const onSelect = (
+    _event?: React.MouseEvent<Element, MouseEvent>,
+    _value?: string | number,
+  ) => {
     setIsOpen(false);
   };
 

@@ -1,5 +1,5 @@
 import * as React from 'react';
-import { global_palette_black_1000 as globalBlack1000 } from '@patternfly/react-tokens/dist/js/global_palette_black_1000';
+import { t_color_gray_95 as globalBlack1000 } from '@patternfly/react-tokens/dist/js/t_color_gray_95';
 import { SVGDefs } from '@patternfly/react-topology';
 
 interface SvgDropShadowFilterProps {

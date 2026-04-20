@@ -1,6 +1,7 @@
 import * as React from 'react';
 import {
   InputGroup,
+  InputGroupItem,
   InputGroupText,
   Spinner,
   TextInput,
@@ -43,38 +44,40 @@ const QuickSearchBar: React.FC<QuickSearchBarProps> = ({
       <InputGroupText className="ocs-quick-search-bar__icon ocs-quick-search-bar__border-none">
         {icon || <QuickSearchIcon />}
       </InputGroupText>
-      <div className="ocs-quick-search-bar__input-wrapper">
-        {/* <span> is only used to calculate the width of input based on the text in search */}
-        <span className="ocs-quick-search-bar__input-dummy" ref={spanRef}>
-          {searchTerm?.length >= searchPlaceholder.length
-            ? searchTerm.replace(/ /g, '\u00a0')
-            : searchPlaceholder}
-        </span>
-        <TextInput
-          type="text"
-          ref={inputRef}
-          aria-label={t('Quick search bar')}
-          className="ocs-quick-search-bar__input"
-          placeholder={searchPlaceholder}
-          onChange={onSearch}
-          autoFocus={autoFocus}
-          value={searchTerm}
-          data-test="input"
-          style={{
-            width: spanRef.current?.offsetWidth
-              ? spanRef.current?.offsetWidth + 2
-              : '0px',
-          }}
-        />
-        {itemsLoaded && showNoResults && (
-          <InputGroupText
-            className="ocs-quick-search-bar__no-results ocs-quick-search-bar__border-none"
-            data-test="quick-search-no-results"
-          >
-            &mdash; {t('No results')}
-          </InputGroupText>
-        )}
-      </div>
+      <InputGroupItem>
+        <div className="ocs-quick-search-bar__input-wrapper">
+          {/* <span> is only used to calculate the width of input based on the text in search */}
+          <span className="ocs-quick-search-bar__input-dummy" ref={spanRef}>
+            {searchTerm?.length >= searchPlaceholder.length
+              ? searchTerm.replace(/ /g, '\u00a0')
+              : searchPlaceholder}
+          </span>
+          <TextInput
+            type="text"
+            ref={inputRef}
+            aria-label={t('Quick search bar')}
+            className="ocs-quick-search-bar__input"
+            placeholder={searchPlaceholder}
+            onChange={onSearch}
+            autoFocus={autoFocus}
+            value={searchTerm}
+            data-test="input"
+            style={{
+              width: spanRef.current?.offsetWidth
+                ? spanRef.current?.offsetWidth + 2
+                : '0px',
+            }}
+          />
+          {itemsLoaded && showNoResults && (
+            <InputGroupText
+              className="ocs-quick-search-bar__no-results ocs-quick-search-bar__border-none"
+              data-test="quick-search-no-results"
+            >
+              &mdash; {t('No results')}
+            </InputGroupText>
+          )}
+        </div>
+      </InputGroupItem>
       {!itemsLoaded && (
         <InputGroupText className="ocs-quick-search-bar__border-none ocs-quick-search-bar__spinner">
           <Spinner size="lg" />

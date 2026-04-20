@@ -1,6 +1,6 @@
 import * as React from 'react';
 import classNames from 'classnames';
-import { Tabs, Tab } from '@patternfly/react-core';
+import { Tabs, Tab, TabProps } from '@patternfly/react-core';
 
 export type Tab = {
   name: string;
@@ -30,7 +30,7 @@ export const SimpleTabNav: React.FC<SimpleTabNavProps> = ({
     selectedTab || tabs[0]?.name,
   );
 
-  const handleTabClick = (_e, tabIndex: string) => {
+  const handleTabClick = (_e, tabIndex: TabProps['eventKey']) => {
     setActiveKey(tabIndex);
     onClickTab && onClickTab(tabIndex);
   };

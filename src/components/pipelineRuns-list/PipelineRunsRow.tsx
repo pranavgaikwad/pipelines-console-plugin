@@ -52,7 +52,7 @@ export const tableColumnClasses = {
   started: 'pf-m-hidden pf-m-visible-on-lg',
   duration: 'pf-m-hidden pf-m-visible-on-xl',
   branch: 'pf-m-hidden pf-m-visible-on-xl pf-m-width-5',
-  actions: 'dropdown-kebab-pf pf-v5-c-table__action',
+  actions: 'dropdown-kebab-pf pf-v6-c-table__action',
 };
 
 type PLRStatusProps = {
